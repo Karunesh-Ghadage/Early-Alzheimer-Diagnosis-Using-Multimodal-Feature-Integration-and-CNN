@@ -1,0 +1,2 @@
+# Early-Alzheimer-Diagnosis-Using-Multimodal-Feature-Integration-and-CNN
+Alzheimer’s disease is the most common cause of dementia, leading to memory loss, confusion, and cognitive decline. Early and reliable detection is critical for timely intervention, yet current diagnostic systems often rely on just one type of data, limiting their accuracy. Our project aims to overcome this by combining speech and MRI brain scans.
